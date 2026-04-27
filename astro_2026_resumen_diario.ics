@@ -1,0 +1,5211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a0e58c1189dd9fc5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:✨ Clima astral 2026-01-01
+DESCRIPTION:Clima astral del día:\n• 00:00 UTC — ⚷ Quirón — pendiente de 
+ efemérides profesionales\n• 07:54 UTC — ✶ Sol Sextil Nodo Norte\n• 07:54
+  UTC — △ Sol Trígono Nodo Sur\n• 13:32 UTC — □ Mercurio Cuadratura Neptu
+ no\n• 21:10 UTC — ☿ Mercurio entra en Capricornio\n\nConsejo: elegí 1 o 
+ 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87323c674c4a250c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:✨ Clima astral 2026-01-02
+DESCRIPTION:Clima astral del día:\n• 05:45 UTC — ✶ Venus Sextil Nodo Nort
+ e\n• 05:45 UTC — △ Venus Trígono Nodo Sur\n• 13:09 UTC — ☽ Luna entra en
+  Cáncer\n\nConsejo: elegí 1 o 2 señales principales y no intentes interp
+ retarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e18211ae1d851301@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:✨ Clima astral 2026-01-03
+DESCRIPTION:Clima astral del día:\n• 10:02 UTC — 🌕 Luna Llena en Cáncer\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19dc971d5506c210@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:✨ Clima astral 2026-01-04
+DESCRIPTION:Clima astral del día:\n• 13:43 UTC — ☽ Luna entra en Leo\n\nC
+ onsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo
+  junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb29b00d25206df@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:✨ Clima astral 2026-01-05
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90f5c915d354c38c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:✨ Clima astral 2026-01-06
+DESCRIPTION:Clima astral del día:\n• 16:36 UTC — ☌ Sol Conjunción Venus\n
+ • 16:56 UTC — ☽ Luna entra en Virgo\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bdb32e8e543c9a4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:✨ Clima astral 2026-01-07
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67c72b47d321c54e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:✨ Clima astral 2026-01-08
+DESCRIPTION:Clima astral del día:\n• 02:43 UTC — ☌ Venus Conjunción Marte
+ \n• 12:29 UTC — ✶ Mercurio Sextil Nodo Norte\n• 12:29 UTC — △ Mercurio T
+ rígono Nodo Sur\n\nConsejo: elegí 1 o 2 señales principales y no intente
+ s interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:556eb5dac548ff3d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:✨ Clima astral 2026-01-09
+DESCRIPTION:Clima astral del día:\n• 00:05 UTC — ☽ Luna entra en Libra\n•
+  11:41 UTC — ☌ Sol Conjunción Marte\n• 17:34 UTC — ☍ Venus Oposición Júp
+ iter\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58a0bd20d86ef2bf@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:✨ Clima astral 2026-01-10
+DESCRIPTION:Clima astral del día:\n• 08:42 UTC — ☍ Sol Oposición Júpiter\
+ n• 14:25 UTC — ☍ Marte Oposición Júpiter\n• 15:48 UTC — 🌗 Cuarto Menguan
+ te en Libra\n\nConsejo: elegí 1 o 2 señales principales y no intentes in
+ terpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26be65c0c527f64c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:✨ Clima astral 2026-01-11
+DESCRIPTION:Clima astral del día:\n• 10:55 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20aaa71cadc48dbf@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:✨ Clima astral 2026-01-12
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8674d8401725b590@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:✨ Clima astral 2026-01-13
+DESCRIPTION:Clima astral del día:\n• 23:33 UTC — ☽ Luna entra en Sagitari
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:991f7111819db5c7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:✨ Clima astral 2026-01-14
+DESCRIPTION:Clima astral del día:\n• 08:16 UTC — ☍ Mercurio Oposición Júp
+ iter\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9030d967c104b4b0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:✨ Clima astral 2026-01-15
+DESCRIPTION:Clima astral del día:\n• 06:18 UTC — ✶ Venus Sextil Saturno\n
+ • 15:22 UTC — △ Venus Trígono Urano\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec29de050550f3ec@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:✨ Clima astral 2026-01-16
+DESCRIPTION:Clima astral del día:\n• 11:47 UTC — ☽ Luna entra en Capricor
+ nio\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9342a9a895423789@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:✨ Clima astral 2026-01-17
+DESCRIPTION:Clima astral del día:\n• 08:33 UTC — ✶ Venus Sextil Neptuno\n
+ • 10:41 UTC — ✶ Sol Sextil Saturno\n• 12:43 UTC — ♀ Venus entra en Acuar
+ io\n• 16:58 UTC — △ Sol Trígono Urano\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a70697458d762ee@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:✨ Clima astral 2026-01-18
+DESCRIPTION:Clima astral del día:\n• 07:39 UTC — ☌ Mercurio Conjunción Ma
+ rte\n• 19:52 UTC — 🌑 Luna Nueva en Capricornio\n• 22:17 UTC — ☽ Luna ent
+ ra en Acuario\n\nConsejo: elegí 1 o 2 señales principales y no intentes 
+ interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81d393c0fe11065f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:✨ Clima astral 2026-01-19
+DESCRIPTION:Clima astral del día:\n• 02:49 UTC — ✶ Plutón Sextil Lilith\n
+ • 04:08 UTC — ✶ Mercurio Sextil Saturno\n• 05:37 UTC — △ Mercurio Trígon
+ o Urano\n• 21:54 UTC — ✶ Sol Sextil Neptuno\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c84e6a12625a285f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:✨ Clima astral 2026-01-20
+DESCRIPTION:Clima astral del día:\n• 01:44 UTC — ☉ Sol entra en Acuario\n
+ • 04:04 UTC — ☌ Venus Conjunción Plutón\n• 05:18 UTC — ✶ Saturno Sextil 
+ Urano\n• 05:50 UTC — ✶ Venus Sextil Lilith\n• 05:56 UTC — △ Marte Trígon
+ o Urano\n• 06:01 UTC — ✶ Marte Sextil Saturno\n• 14:33 UTC — ✶ Mercurio 
+ Sextil Neptuno\n• 16:41 UTC — ☿ Mercurio entra en Acuario\n\nConsejo: el
+ egí 1 o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72f2656382a71be2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:✨ Clima astral 2026-01-21
+DESCRIPTION:Clima astral del día:\n• 06:49 UTC — ☽ Luna entra en Piscis\n
+ • 15:46 UTC — ☌ Sol Conjunción Mercurio\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b35a84332f8007@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:✨ Clima astral 2026-01-22
+DESCRIPTION:Clima astral del día:\n• 17:13 UTC — ☌ Mercurio Conjunción Pl
+ utón\n• 21:37 UTC — ✶ Mercurio Sextil Lilith\n\nConsejo: elegí 1 o 2 señ
+ ales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26991ae2e7b91372@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:✨ Clima astral 2026-01-23
+DESCRIPTION:Clima astral del día:\n• 06:39 UTC — ✶ Marte Sextil Neptuno\n
+ • 09:16 UTC — ♂ Marte entra en Acuario\n• 10:28 UTC — ☌ Sol Conjunción P
+ lutón\n• 13:25 UTC — ☽ Luna entra en Aries\n• 19:37 UTC — ✶ Sol Sextil L
+ ilith\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d01909743482fc3e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:✨ Clima astral 2026-01-24
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24516949f55d77a8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:✨ Clima astral 2026-01-25
+DESCRIPTION:Clima astral del día:\n• 18:05 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf51bea87b930956@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:✨ Clima astral 2026-01-26
+DESCRIPTION:Clima astral del día:\n• 04:47 UTC — 🌓 Cuarto Creciente en Ta
+ uro\n• 17:40 UTC — ♆ Neptuno entra en Aries\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd892c5a720b858@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:✨ Clima astral 2026-01-27
+DESCRIPTION:Clima astral del día:\n• 20:55 UTC — ☽ Luna entra en Géminis\
+ n• 23:01 UTC — ☌ Marte Conjunción Plutón\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6b5e7a98c804204@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:✨ Clima astral 2026-01-28
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92441142ba1aac5e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:✨ Clima astral 2026-01-29
+DESCRIPTION:Clima astral del día:\n• 00:23 UTC — ✶ Marte Sextil Lilith\n•
+  10:14 UTC — ☌ Mercurio Conjunción Venus\n• 22:31 UTC — ☽ Luna entra en 
+ Cáncer\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddef6179ce5f8f0d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:✨ Clima astral 2026-01-30
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05bf6a90bdd9566b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:✨ Clima astral 2026-01-31
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7aadf50b2e921667@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:✨ Clima astral 2026-02-01
+DESCRIPTION:Clima astral del día:\n• 00:08 UTC — ☽ Luna entra en Leo\n• 2
+ 2:09 UTC — 🌕 Luna Llena en Leo\n\nConsejo: elegí 1 o 2 señales principal
+ es y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58c74ea5a3ef2b01@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:✨ Clima astral 2026-02-02
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65437688a0172ab0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:✨ Clima astral 2026-02-03
+DESCRIPTION:Clima astral del día:\n• 03:21 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd45e1c2234fdf88@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:✨ Clima astral 2026-02-04
+DESCRIPTION:Clima astral del día:\n• 02:33 UTC — ♅ Urano estaciona direct
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f6397706328e8b9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:✨ Clima astral 2026-02-05
+DESCRIPTION:Clima astral del día:\n• 09:32 UTC — ☽ Luna entra en Libra\n•
+  12:14 UTC — □ Mercurio Cuadratura Urano\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45b67059469eb9f9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:✨ Clima astral 2026-02-06
+DESCRIPTION:Clima astral del día:\n• 22:48 UTC — ☿ Mercurio entra en Pisc
+ is\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6679baef4c56bee@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:✨ Clima astral 2026-02-07
+DESCRIPTION:Clima astral del día:\n• 19:13 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2dc5ba34aef0b20b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:✨ Clima astral 2026-02-08
+DESCRIPTION:Clima astral del día:\n• 09:48 UTC — □ Venus Cuadratura Urano
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d7ccdd2fb519491@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:✨ Clima astral 2026-02-09
+DESCRIPTION:Clima astral del día:\n• 12:43 UTC — 🌗 Cuarto Menguante en Es
+ corpio\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:83e22adf76dd3897@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:✨ Clima astral 2026-02-10
+DESCRIPTION:Clima astral del día:\n• 06:57 UTC — □ Mercurio Cuadratura Li
+ lith\n• 07:21 UTC — ☽ Luna entra en Sagitario\n• 10:18 UTC — ♀ Venus ent
+ ra en Piscis\n\nConsejo: elegí 1 o 2 señales principales y no intentes i
+ nterpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06da9e8e6a6dd3d0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:✨ Clima astral 2026-02-11
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:695776f5b30af77c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:✨ Clima astral 2026-02-12
+DESCRIPTION:Clima astral del día:\n• 07:05 UTC — ☌ Mercurio Conjunción No
+ do Norte\n• 07:05 UTC — ☍ Mercurio Oposición Nodo Sur\n• 19:44 UTC — ☽ L
+ una entra en Capricornio\n\nConsejo: elegí 1 o 2 señales principales y n
+ o intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfbafaa581849df6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:✨ Clima astral 2026-02-13
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:855d8eca1c08bb2f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:✨ Clima astral 2026-02-14
+DESCRIPTION:Clima astral del día:\n• 00:11 UTC — ♄ Saturno entra en Aries
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a26a4b5bfe3d5b6c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:✨ Clima astral 2026-02-15
+DESCRIPTION:Clima astral del día:\n• 06:16 UTC — ☽ Luna entra en Acuario\
+ n• 12:05 UTC — □ Venus Cuadratura Lilith\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82b731bfb36f1b6e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:✨ Clima astral 2026-02-16
+DESCRIPTION:Clima astral del día:\n• 05:01 UTC — □ Sol Cuadratura Urano\n
+ • 21:35 UTC — △ Mercurio Trígono Júpiter\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:341cc0601c5a8be8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:✨ Clima astral 2026-02-17
+DESCRIPTION:Clima astral del día:\n• 12:01 UTC — 🌑 Luna Nueva en Acuario\
+ n• 12:11 UTC — 🌘 Eclipse Solar anular\n• 13:45 UTC — ☌ Venus Conjunción 
+ Nodo Norte\n• 13:45 UTC — ☍ Venus Oposición Nodo Sur\n• 14:09 UTC — ☽ Lu
+ na entra en Piscis\n\nConsejo: elegí 1 o 2 señales principales y no inte
+ ntes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:876ca353e90bb850@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:✨ Clima astral 2026-02-18
+DESCRIPTION:Clima astral del día:\n• 15:51 UTC — ☉ Sol entra en Piscis\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c11aa5b50057026@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:✨ Clima astral 2026-02-19
+DESCRIPTION:Clima astral del día:\n• 19:39 UTC — ☽ Luna entra en Aries\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e7141d88001db00@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:✨ Clima astral 2026-02-20
+DESCRIPTION:Clima astral del día:\n• 16:51 UTC — ☌ Saturno Conjunción Nep
+ tuno\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d47b2e8cd67eaa95@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:✨ Clima astral 2026-02-21
+DESCRIPTION:Clima astral del día:\n• 23:30 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb2ccd5f26299c3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:✨ Clima astral 2026-02-22
+DESCRIPTION:Clima astral del día:\n• 20:02 UTC — △ Venus Trígono Júpiter\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c2d750924dfd5bf@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:✨ Clima astral 2026-02-23
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0568f5b5252771f4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:✨ Clima astral 2026-02-24
+DESCRIPTION:Clima astral del día:\n• 02:28 UTC — ☽ Luna entra en Géminis\
+ n• 12:27 UTC — 🌓 Cuarto Creciente en Géminis\n\nConsejo: elegí 1 o 2 señ
+ ales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5511a1d33da6d509@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:✨ Clima astral 2026-02-25
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c0dda8d06a7df6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:✨ Clima astral 2026-02-26
+DESCRIPTION:Clima astral del día:\n• 03:41 UTC — □ Sol Cuadratura Lilith\
+ n• 05:11 UTC — ☽ Luna entra en Cáncer\n• 06:48 UTC — ☿ Mercurio estacion
+ a retrógrado\n\nConsejo: elegí 1 o 2 señales principales y no intentes i
+ nterpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13120832d68bc0f9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:✨ Clima astral 2026-02-27
+DESCRIPTION:Clima astral del día:\n• 13:57 UTC — ☌ Sol Conjunción Nodo No
+ rte\n• 13:57 UTC — ☍ Sol Oposición Nodo Sur\n• 16:21 UTC — □ Marte Cuadr
+ atura Urano\n\nConsejo: elegí 1 o 2 señales principales y no intentes in
+ terpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0f2787832fcbebc@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:✨ Clima astral 2026-02-28
+DESCRIPTION:Clima astral del día:\n• 05:22 UTC — ☌ Mercurio Conjunción Ve
+ nus\n• 08:16 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1be914621edb058@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:✨ Clima astral 2026-03-01
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2825601d812b466e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:✨ Clima astral 2026-03-02
+DESCRIPTION:Clima astral del día:\n• 12:33 UTC — ☽ Luna entra en Virgo\n•
+  14:15 UTC — ♂ Marte entra en Piscis\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5380c3839544a25e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:✨ Clima astral 2026-03-03
+DESCRIPTION:Clima astral del día:\n• 11:33 UTC — 🌘 Eclipse Lunar total\n•
+  11:37 UTC — 🌕 Luna Llena en Virgo\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb1fa42d0d4cd01@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:✨ Clima astral 2026-03-04
+DESCRIPTION:Clima astral del día:\n• 16:40 UTC — ✶ Venus Sextil Urano\n• 
+ 18:55 UTC — ☽ Luna entra en Libra\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79acc76943180fb3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:✨ Clima astral 2026-03-05
+DESCRIPTION:Clima astral del día:\n• 17:14 UTC — △ Sol Trígono Júpiter\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e50f857478180e2b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:✨ Clima astral 2026-03-06
+DESCRIPTION:Clima astral del día:\n• 10:45 UTC — ♀ Venus entra en Aries\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73483d14a1ae28dd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:✨ Clima astral 2026-03-07
+DESCRIPTION:Clima astral del día:\n• 04:01 UTC — ☽ Luna entra en Escorpio
+ \n• 11:00 UTC — ☌ Sol Conjunción Mercurio\n• 11:27 UTC — ☌ Venus Conjunc
+ ión Neptuno\n\nConsejo: elegí 1 o 2 señales principales y no intentes in
+ terpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd179ca1ece162a2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:✨ Clima astral 2026-03-08
+DESCRIPTION:Clima astral del día:\n• 13:39 UTC — ☌ Venus Conjunción Satur
+ no\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a76b17e34dafaa4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:✨ Clima astral 2026-03-09
+DESCRIPTION:Clima astral del día:\n• 05:26 UTC — △ Mercurio Trígono Júpit
+ er\n• 15:36 UTC — ☽ Luna entra en Sagitario\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38f4f351a72338cb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:✨ Clima astral 2026-03-10
+DESCRIPTION:Clima astral del día:\n• 04:37 UTC — □ Nodo Norte Cuadratura 
+ Lilith\n• 04:37 UTC — □ Nodo Sur Cuadratura Lilith\n• 06:51 UTC — ✶ Venu
+ s Sextil Plutón\n\nConsejo: elegí 1 o 2 señales principales y no intente
+ s interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05529d89e78b78a1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:✨ Clima astral 2026-03-11
+DESCRIPTION:Clima astral del día:\n• 03:30 UTC — ♃ Júpiter estaciona dire
+ cto\n• 09:38 UTC — 🌗 Cuarto Menguante en Sagitario\n\nConsejo: elegí 1 o
+  2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76eb17b6cf4d0910@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:✨ Clima astral 2026-03-12
+DESCRIPTION:Clima astral del día:\n• 04:07 UTC — ☽ Luna entra en Capricor
+ nio\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7610f373224c7d2e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:✨ Clima astral 2026-03-13
+DESCRIPTION:Clima astral del día:\n• 21:48 UTC — ☌ Marte Conjunción Nodo 
+ Norte\n• 21:48 UTC — ☍ Marte Oposición Nodo Sur\n• 22:41 UTC — △ Venus T
+ rígono Lilith\n\nConsejo: elegí 1 o 2 señales principales y no intentes 
+ interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1fd5cc2ab63513f5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:✨ Clima astral 2026-03-14
+DESCRIPTION:Clima astral del día:\n• 12:01 UTC — □ Marte Cuadratura Lilit
+ h\n• 15:13 UTC — ☽ Luna entra en Acuario\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d54b3c42ee3498cb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:✨ Clima astral 2026-03-15
+DESCRIPTION:Clima astral del día:\n• 08:20 UTC — ☌ Mercurio Conjunción Ma
+ rte\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:154b44e7c06d86d0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:✨ Clima astral 2026-03-16
+DESCRIPTION:Clima astral del día:\n• 05:54 UTC — □ Mercurio Cuadratura Li
+ lith\n• 23:15 UTC — ☽ Luna entra en Piscis\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81db990eeda261e2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:✨ Clima astral 2026-03-17
+DESCRIPTION:Clima astral del día:\n• 17:48 UTC — ☌ Mercurio Conjunción No
+ do Norte\n• 17:48 UTC — ☍ Mercurio Oposición Nodo Sur\n\nConsejo: elegí 
+ 1 o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72709f35087b3c09@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:✨ Clima astral 2026-03-18
+DESCRIPTION:Clima astral del día:\n• 16:09 UTC — □ Venus Cuadratura Júpit
+ er\n• 20:20 UTC — ✶ Sol Sextil Urano\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3874e041a91db5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:✨ Clima astral 2026-03-19
+DESCRIPTION:Clima astral del día:\n• 01:23 UTC — 🌑 Luna Nueva en Piscis\n
+ • 04:02 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b78b4c347f921657@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:✨ Clima astral 2026-03-20
+DESCRIPTION:Clima astral del día:\n• 14:45 UTC — ☉ Sol entra en Aries\n• 
+ 19:32 UTC — ☿ Mercurio estaciona directo\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5c3cc5eca237a25@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:✨ Clima astral 2026-03-21
+DESCRIPTION:Clima astral del día:\n• 06:35 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acde43e03b0fa104@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:✨ Clima astral 2026-03-22
+DESCRIPTION:Clima astral del día:\n• 00:01 UTC — △ Marte Trígono Júpiter\
+ n• 11:18 UTC — ☌ Sol Conjunción Neptuno\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0b6828745a61aa@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:✨ Clima astral 2026-03-23
+DESCRIPTION:Clima astral del día:\n• 05:32 UTC — ☌ Mercurio Conjunción No
+ do Norte\n• 05:32 UTC — ☍ Mercurio Oposición Nodo Sur\n• 08:18 UTC — ☽ L
+ una entra en Géminis\n\nConsejo: elegí 1 o 2 señales principales y no in
+ tentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d91c6b60644b66ab@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:✨ Clima astral 2026-03-24
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4effffc5912793c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:✨ Clima astral 2026-03-25
+DESCRIPTION:Clima astral del día:\n• 08:55 UTC — ☌ Sol Conjunción Saturno
+ \n• 10:32 UTC — ☽ Luna entra en Cáncer\n• 18:16 UTC — ✶ Sol Sextil Plutó
+ n\n• 19:17 UTC — 🌓 Cuarto Creciente en Cáncer\n\nConsejo: elegí 1 o 2 se
+ ñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0cf316d1e2131bd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:✨ Clima astral 2026-03-26
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81b4c331693863a5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:✨ Clima astral 2026-03-27
+DESCRIPTION:Clima astral del día:\n• 14:10 UTC — ☽ Luna entra en Leo\n\nC
+ onsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo
+  junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d37c0f29b2fdb61@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:✨ Clima astral 2026-03-28
+DESCRIPTION:Clima astral del día:\n• 04:52 UTC — □ Mercurio Cuadratura Li
+ lith\n• 22:09 UTC — ✶ Saturno Sextil Plutón\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44f63fd309171d41@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:✨ Clima astral 2026-03-29
+DESCRIPTION:Clima astral del día:\n• 19:33 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:190d2c083c3bb3a6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:✨ Clima astral 2026-03-30
+DESCRIPTION:Clima astral del día:\n• 16:00 UTC — ♀ Venus entra en Tauro\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01a9a8ae027fb270@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:✨ Clima astral 2026-03-31
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e83618ba82bac2f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:✨ Clima astral 2026-04-01
+DESCRIPTION:Clima astral del día:\n• 01:45 UTC — △ Sol Trígono Lilith\n• 
+ 02:50 UTC — ☽ Luna entra en Libra\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47948dee396ed5fe@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:✨ Clima astral 2026-04-02
+DESCRIPTION:Clima astral del día:\n• 02:12 UTC — 🌕 Luna Llena en Libra\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:760d7f12e9e4f92e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:✨ Clima astral 2026-04-03
+DESCRIPTION:Clima astral del día:\n• 11:19 UTC — △ Mercurio Trígono Júpit
+ er\n• 12:10 UTC — ☽ Luna entra en Escorpio\n• 22:37 UTC — □ Venus Cuadra
+ tura Plutón\n\nConsejo: elegí 1 o 2 señales principales y no intentes in
+ terpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff6a42367a8dce2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:✨ Clima astral 2026-04-04
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c22894c551a7067@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:✨ Clima astral 2026-04-05
+DESCRIPTION:Clima astral del día:\n• 22:22 UTC — □ Sol Cuadratura Júpiter
+ \n• 23:31 UTC — ☽ Luna entra en Sagitario\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f353248816b66db@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:✨ Clima astral 2026-04-06
+DESCRIPTION:Clima astral del día:\n• 09:27 UTC — ✶ Venus Sextil Nodo Nort
+ e\n• 09:27 UTC — △ Venus Trígono Nodo Sur\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d168a0b92366d3a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:✨ Clima astral 2026-04-07
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07882c28b921cfcd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:✨ Clima astral 2026-04-08
+DESCRIPTION:Clima astral del día:\n• 12:04 UTC — ☽ Luna entra en Capricor
+ nio\n• 16:11 UTC — ✶ Marte Sextil Urano\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32b07bcdfe4804f9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:✨ Clima astral 2026-04-09
+DESCRIPTION:Clima astral del día:\n• 19:36 UTC — ♂ Marte entra en Aries\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f54248588b70207f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:✨ Clima astral 2026-04-10
+DESCRIPTION:Clima astral del día:\n• 04:51 UTC — 🌗 Cuarto Menguante en Ca
+ pricornio\n• 23:55 UTC — ☽ Luna entra en Acuario\n\nConsejo: elegí 1 o 2
+  señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d91ccad99275f45e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:✨ Clima astral 2026-04-11
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5cc062c0883c07@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:✨ Clima astral 2026-04-12
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f40ac4c72343761@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:✨ Clima astral 2026-04-13
+DESCRIPTION:Clima astral del día:\n• 05:30 UTC — ☌ Marte Conjunción Neptu
+ no\n• 08:21 UTC — ✶ Venus Sextil Júpiter\n• 08:55 UTC — ☽ Luna entra en 
+ Piscis\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62ef62e2e2b4864e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:✨ Clima astral 2026-04-14
+DESCRIPTION:Clima astral del día:\n• 17:06 UTC — ✶ Mercurio Sextil Urano\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4b20cb29537e6e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:✨ Clima astral 2026-04-15
+DESCRIPTION:Clima astral del día:\n• 03:21 UTC — ☿ Mercurio entra en Arie
+ s\n• 14:03 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:111c6dacbb0e9484@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:✨ Clima astral 2026-04-16
+DESCRIPTION:Clima astral del día:\n• 18:55 UTC — ✶ Marte Sextil Plutón\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb16437940c713f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:✨ Clima astral 2026-04-17
+DESCRIPTION:Clima astral del día:\n• 02:00 UTC — ☌ Mercurio Conjunción Ne
+ ptuno\n• 11:51 UTC — 🌑 Luna Nueva en Aries\n• 15:57 UTC — ☽ Luna entra e
+ n Tauro\n\nConsejo: elegí 1 o 2 señales principales y no intentes interp
+ retarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb02543a31735055@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:✨ Clima astral 2026-04-18
+DESCRIPTION:Clima astral del día:\n• 20:32 UTC — ✶ Mercurio Sextil Plutón
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1923864440eb371@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:✨ Clima astral 2026-04-19
+DESCRIPTION:Clima astral del día:\n• 16:17 UTC — ☽ Luna entra en Géminis\
+ n• 22:43 UTC — ☌ Marte Conjunción Saturno\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1347e8c585bc29c1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:✨ Clima astral 2026-04-20
+DESCRIPTION:Clima astral del día:\n• 01:39 UTC — ☉ Sol entra en Tauro\n• 
+ 11:18 UTC — ☌ Mercurio Conjunción Saturno\n• 21:42 UTC — ☌ Mercurio Conj
+ unción Marte\n\nConsejo: elegí 1 o 2 señales principales y no intentes i
+ nterpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ab5376afc9a80a1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:✨ Clima astral 2026-04-21
+DESCRIPTION:Clima astral del día:\n• 17:00 UTC — ☽ Luna entra en Cáncer\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7bf8b93a791a470@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:✨ Clima astral 2026-04-22
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c9e7081acb873089@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:✨ Clima astral 2026-04-23
+DESCRIPTION:Clima astral del día:\n• 19:40 UTC — ☽ Luna entra en Leo\n\nC
+ onsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo
+  junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79533983bc0b535d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:✨ Clima astral 2026-04-24
+DESCRIPTION:Clima astral del día:\n• 01:58 UTC — ☌ Venus Conjunción Urano
+ \n• 02:31 UTC — 🌓 Cuarto Creciente en Leo\n• 04:03 UTC — ♀ Venus entra e
+ n Géminis\n• 04:34 UTC — △ Mercurio Trígono Lilith\n\nConsejo: elegí 1 o
+  2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8efe665fc27172@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:✨ Clima astral 2026-04-25
+DESCRIPTION:Clima astral del día:\n• 16:32 UTC — □ Sol Cuadratura Plutón\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f453e9ba266a4e43@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:✨ Clima astral 2026-04-26
+DESCRIPTION:Clima astral del día:\n• 00:51 UTC — ♅ Urano entra en Géminis
+ \n• 01:04 UTC — ☽ Luna entra en Virgo\n• 17:42 UTC — ✶ Venus Sextil Nept
+ uno\n• 18:31 UTC — □ Mercurio Cuadratura Júpiter\n\nConsejo: elegí 1 o 2
+  señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec52b2a6bab15d69@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:✨ Clima astral 2026-04-27
+DESCRIPTION:Clima astral del día:\n• 14:33 UTC — ✶ Sol Sextil Nodo Norte\
+ n• 14:33 UTC — △ Sol Trígono Nodo Sur\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d536418a2022cbb4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:✨ Clima astral 2026-04-28
+DESCRIPTION:Clima astral del día:\n• 09:02 UTC — ☽ Luna entra en Libra\n•
+  10:44 UTC — △ Marte Trígono Lilith\n• 16:39 UTC — △ Venus Trígono Plutó
+ n\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce84287f2109a76@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:✨ Clima astral 2026-04-29
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3eceb659af1d2ef6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:✨ Clima astral 2026-04-30
+DESCRIPTION:Clima astral del día:\n• 01:29 UTC — □ Venus Cuadratura Nodo 
+ Norte\n• 01:29 UTC — □ Venus Cuadratura Nodo Sur\n• 19:01 UTC — ☽ Luna e
+ ntra en Escorpio\n\nConsejo: elegí 1 o 2 señales principales y no intent
+ es interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bfca9d9a85723f3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:✨ Clima astral 2026-05-01
+DESCRIPTION:Clima astral del día:\n• 17:23 UTC — 🌕 Luna Llena en Escorpio
+ \n• 18:45 UTC — ✶ Venus Sextil Saturno\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3202c3eae459f49e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:✨ Clima astral 2026-05-02
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8672474dfbb7f9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:✨ Clima astral 2026-05-03
+DESCRIPTION:Clima astral del día:\n• 02:56 UTC — ☿ Mercurio entra en Taur
+ o\n• 06:33 UTC — ☽ Luna entra en Sagitario\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1587ec952121a7d6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:✨ Clima astral 2026-05-04
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a855ab664ef50d53@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:✨ Clima astral 2026-05-05
+DESCRIPTION:Clima astral del día:\n• 02:08 UTC — □ Marte Cuadratura Júpit
+ er\n• 19:06 UTC — ☽ Luna entra en Capricornio\n• 22:07 UTC — □ Mercurio 
+ Cuadratura Plutón\n\nConsejo: elegí 1 o 2 señales principales y no inten
+ tes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a27c09b4ae98d8e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:✨ Clima astral 2026-05-06
+DESCRIPTION:Clima astral del día:\n• 04:40 UTC — ✶ Mercurio Sextil Nodo N
+ orte\n• 04:40 UTC — △ Mercurio Trígono Nodo Sur\n• 15:34 UTC — ♇ Plutón 
+ estaciona retrógrado\n• 20:24 UTC — ☍ Venus Oposición Lilith\n\nConsejo:
+  elegí 1 o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1b0d9927cfb87d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:✨ Clima astral 2026-05-07
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:424b180941424a40@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:✨ Clima astral 2026-05-08
+DESCRIPTION:Clima astral del día:\n• 07:27 UTC — ☽ Luna entra en Acuario\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b35e5cff6a6e069d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:✨ Clima astral 2026-05-09
+DESCRIPTION:Clima astral del día:\n• 21:10 UTC — 🌗 Cuarto Menguante en Ac
+ uario\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c261f8e4cffe771@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:✨ Clima astral 2026-05-10
+DESCRIPTION:Clima astral del día:\n• 17:39 UTC — ☽ Luna entra en Piscis\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e75dbf0bd7be4b1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:✨ Clima astral 2026-05-11
+DESCRIPTION:Clima astral del día:\n• 02:13 UTC — ✶ Sol Sextil Júpiter\n\n
+ Consejo: elegí 1 o 2 señales principales y no intentes interpretarlo tod
+ o junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3898c15f2125665b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:✨ Clima astral 2026-05-12
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b93042806dd75b9b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:✨ Clima astral 2026-05-13
+DESCRIPTION:Clima astral del día:\n• 00:03 UTC — ☽ Luna entra en Aries\n•
+  04:43 UTC — ✶ Mercurio Sextil Júpiter\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c0e62d32a596d8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:✨ Clima astral 2026-05-14
+DESCRIPTION:Clima astral del día:\n• 14:23 UTC — ☌ Sol Conjunción Mercuri
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bbbc08d4216aa20@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:✨ Clima astral 2026-05-15
+DESCRIPTION:Clima astral del día:\n• 02:31 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa989df35055bbca@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:✨ Clima astral 2026-05-16
+DESCRIPTION:Clima astral del día:\n• 20:01 UTC — 🌑 Luna Nueva en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2acaaefe13a2c22@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:✨ Clima astral 2026-05-17
+DESCRIPTION:Clima astral del día:\n• 02:23 UTC — ☽ Luna entra en Géminis\
+ n• 10:26 UTC — ☿ Mercurio entra en Géminis\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:782740f412979095@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:✨ Clima astral 2026-05-18
+DESCRIPTION:Clima astral del día:\n• 00:10 UTC — ☌ Mercurio Conjunción Ur
+ ano\n• 22:25 UTC — ♂ Marte entra en Tauro\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0247a9b5ac7909@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:✨ Clima astral 2026-05-19
+DESCRIPTION:Clima astral del día:\n• 01:05 UTC — ♀ Venus entra en Cáncer\
+ n• 01:46 UTC — ☽ Luna entra en Cáncer\n• 04:05 UTC — ✶ Mercurio Sextil N
+ eptuno\n• 05:37 UTC — ✶ Venus Sextil Marte\n• 16:16 UTC — □ Mercurio Cua
+ dratura Nodo Norte\n• 16:16 UTC — □ Mercurio Cuadratura Nodo Sur\n• 22:5
+ 2 UTC — △ Mercurio Trígono Plutón\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0831fdda0d98a4e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:✨ Clima astral 2026-05-20
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:228344e7acd1101a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:✨ Clima astral 2026-05-21
+DESCRIPTION:Clima astral del día:\n• 00:36 UTC — ☉ Sol entra en Géminis\n
+ • 02:47 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31298e633d9931f4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:✨ Clima astral 2026-05-22
+DESCRIPTION:Clima astral del día:\n• 06:31 UTC — □ Venus Cuadratura Neptu
+ no\n• 14:26 UTC — ☌ Sol Conjunción Urano\n• 18:04 UTC — ✶ Mercurio Sexti
+ l Saturno\n• 23:30 UTC — △ Venus Trígono Nodo Norte\n• 23:30 UTC — ✶ Ven
+ us Sextil Nodo Sur\n\nConsejo: elegí 1 o 2 señales principales y no inte
+ ntes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:767d4d9ee93a41f6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:✨ Clima astral 2026-05-23
+DESCRIPTION:Clima astral del día:\n• 06:57 UTC — ☽ Luna entra en Virgo\n•
+  11:10 UTC — 🌓 Cuarto Creciente en Virgo\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be118d0d4b110115@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:✨ Clima astral 2026-05-24
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cec0bd3dc80b8c82@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:✨ Clima astral 2026-05-25
+DESCRIPTION:Clima astral del día:\n• 02:22 UTC — ✶ Sol Sextil Neptuno\n• 
+ 04:06 UTC — ✶ Marte Sextil Nodo Norte\n• 04:06 UTC — △ Marte Trígono Nod
+ o Sur\n• 14:34 UTC — ☽ Luna entra en Libra\n• 17:14 UTC — ☍ Mercurio Opo
+ sición Lilith\n• 20:44 UTC — □ Sol Cuadratura Nodo Norte\n• 20:44 UTC — 
+ □ Sol Cuadratura Nodo Sur\n\nConsejo: elegí 1 o 2 señales principales y 
+ no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b92f3d8cd223446@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:✨ Clima astral 2026-05-26
+DESCRIPTION:Clima astral del día:\n• 04:01 UTC — □ Marte Cuadratura Plutó
+ n\n• 15:52 UTC — △ Sol Trígono Plutón\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63c941bd2f05d03a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:✨ Clima astral 2026-05-27
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47f9c612ec6fe833@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:✨ Clima astral 2026-05-28
+DESCRIPTION:Clima astral del día:\n• 00:52 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5353cca9150a22@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:✨ Clima astral 2026-05-29
+DESCRIPTION:Clima astral del día:\n• 03:02 UTC — □ Venus Cuadratura Satur
+ no\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6cae6fe13922bfa@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:✨ Clima astral 2026-05-30
+DESCRIPTION:Clima astral del día:\n• 12:44 UTC — ☽ Luna entra en Sagitari
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:579e0a4218cef3b7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:✨ Clima astral 2026-05-31
+DESCRIPTION:Clima astral del día:\n• 08:45 UTC — 🌕 Luna Llena en Sagitari
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c5ef3d66fd05ba0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:✨ Clima astral 2026-06-01
+DESCRIPTION:Clima astral del día:\n• 11:55 UTC — ☿ Mercurio entra en Cánc
+ er\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2915e18181eb211e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:✨ Clima astral 2026-06-02
+DESCRIPTION:Clima astral del día:\n• 01:19 UTC — ☽ Luna entra en Capricor
+ nio\n• 22:48 UTC — ✶ Sol Sextil Saturno\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c747b91ada1cbf9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:✨ Clima astral 2026-06-03
+DESCRIPTION:Clima astral del día:\n• 09:53 UTC — △ Mercurio Trígono Nodo 
+ Norte\n• 09:53 UTC — ✶ Mercurio Sextil Nodo Sur\n\nConsejo: elegí 1 o 2 
+ señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ffdba5976b536e3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:✨ Clima astral 2026-06-04
+DESCRIPTION:Clima astral del día:\n• 00:18 UTC — □ Mercurio Cuadratura Ne
+ ptuno\n• 13:45 UTC — ☽ Luna entra en Acuario\n\nConsejo: elegí 1 o 2 señ
+ ales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5db1ff34a4e4e9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:✨ Clima astral 2026-06-05
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e64a4bbbd150382c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:✨ Clima astral 2026-06-06
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd60d5f94bc021e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:✨ Clima astral 2026-06-07
+DESCRIPTION:Clima astral del día:\n• 00:42 UTC — ☽ Luna entra en Piscis\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7dd50ce6c588de15@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:✨ Clima astral 2026-06-08
+DESCRIPTION:Clima astral del día:\n• 10:00 UTC — 🌗 Cuarto Menguante en Pi
+ scis\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d94d815708c0aae@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:✨ Clima astral 2026-06-09
+DESCRIPTION:Clima astral del día:\n• 08:33 UTC — ☽ Luna entra en Aries\n•
+  19:59 UTC — ☌ Venus Conjunción Júpiter\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87023eb51faf0c26@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:✨ Clima astral 2026-06-10
+DESCRIPTION:Clima astral del día:\n• 00:47 UTC — ☍ Sol Oposición Lilith\n
+ • 05:44 UTC — □ Mercurio Cuadratura Saturno\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af842d7df2c2dc52@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:✨ Clima astral 2026-06-11
+DESCRIPTION:Clima astral del día:\n• 12:28 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b2f6dc6e911a068@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:✨ Clima astral 2026-06-12
+DESCRIPTION:Clima astral del día:\n• 07:31 UTC — □ Urano Cuadratura Nodo 
+ Norte\n• 07:31 UTC — □ Urano Cuadratura Nodo Sur\n\nConsejo: elegí 1 o 2
+  señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d37e0a11fd053f0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:✨ Clima astral 2026-06-13
+DESCRIPTION:Clima astral del día:\n• 10:46 UTC — ♀ Venus entra en Leo\n• 
+ 13:06 UTC — ☽ Luna entra en Géminis\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c11a5ed7af08ad0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:✨ Clima astral 2026-06-14
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:91d1634c06882bac@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:✨ Clima astral 2026-06-15
+DESCRIPTION:Clima astral del día:\n• 02:54 UTC — 🌑 Luna Nueva en Géminis\
+ n• 12:14 UTC — ☽ Luna entra en Cáncer\n• 22:52 UTC — ✶ Venus Sextil Uran
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7c0945171f6fedb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:✨ Clima astral 2026-06-16
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9874a4e7822c3f4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:✨ Clima astral 2026-06-17
+DESCRIPTION:Clima astral del día:\n• 03:40 UTC — △ Venus Trígono Neptuno\
+ n• 12:05 UTC — ☽ Luna entra en Leo\n• 20:38 UTC — ☍ Venus Oposición Plut
+ ón\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99b520a8b4c935ba@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:✨ Clima astral 2026-06-18
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e986194769fa6b8e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:✨ Clima astral 2026-06-19
+DESCRIPTION:Clima astral del día:\n• 14:36 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8bd8c43dc87d2b90@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:✨ Clima astral 2026-06-20
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d490e119e07c7af6@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:✨ Clima astral 2026-06-21
+DESCRIPTION:Clima astral del día:\n• 08:24 UTC — ☉ Sol entra en Cáncer\n•
+  20:54 UTC — ☽ Luna entra en Libra\n• 21:55 UTC — 🌓 Cuarto Creciente en 
+ Libra\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d465703596e24b3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:✨ Clima astral 2026-06-22
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52e5e3bd3881c696@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:✨ Clima astral 2026-06-23
+DESCRIPTION:Clima astral del día:\n• 08:02 UTC — △ Sol Trígono Nodo Norte
+ \n• 08:02 UTC — ✶ Sol Sextil Nodo Sur\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab1310c44a821d8d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:✨ Clima astral 2026-06-24
+DESCRIPTION:Clima astral del día:\n• 06:43 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c84d305163a9abd1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:✨ Clima astral 2026-06-25
+DESCRIPTION:Clima astral del día:\n• 12:01 UTC — △ Venus Trígono Saturno\
+ n• 22:38 UTC — □ Sol Cuadratura Neptuno\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:183e1427a42a93a0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:✨ Clima astral 2026-06-26
+DESCRIPTION:Clima astral del día:\n• 18:40 UTC — ☽ Luna entra en Sagitari
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbabff6056881c7c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:✨ Clima astral 2026-06-27
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c39a5c5a5fc27440@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:✨ Clima astral 2026-06-28
+DESCRIPTION:Clima astral del día:\n• 04:50 UTC — ✶ Marte Sextil Júpiter\n
+ • 19:29 UTC — ♂ Marte entra en Géminis\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54e267d3b140bd57@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:✨ Clima astral 2026-06-29
+DESCRIPTION:Clima astral del día:\n• 07:18 UTC — ☽ Luna entra en Capricor
+ nio\n• 17:35 UTC — ☿ Mercurio estaciona retrógrado\n• 23:56 UTC — 🌕 Luna
+  Llena en Capricornio\n\nConsejo: elegí 1 o 2 señales principales y no i
+ ntentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e171d9ba2d71091a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:✨ Clima astral 2026-06-30
+DESCRIPTION:Clima astral del día:\n• 04:26 UTC — □ Marte Cuadratura Nodo 
+ Norte\n• 04:26 UTC — □ Marte Cuadratura Nodo Sur\n• 05:52 UTC — ♃ Júpite
+ r entra en Leo\n\nConsejo: elegí 1 o 2 señales principales y no intentes
+  interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f565756dbcc84ebe@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:✨ Clima astral 2026-07-01
+DESCRIPTION:Clima astral del día:\n• 19:32 UTC — ☽ Luna entra en Acuario\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a218cf3b06e0fc82@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:✨ Clima astral 2026-07-02
+DESCRIPTION:Clima astral del día:\n• 07:31 UTC — △ Venus Trígono Lilith\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e3cb3926dfd4f8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:✨ Clima astral 2026-07-03
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af8b5e7f1bd0f1fa@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:✨ Clima astral 2026-07-04
+DESCRIPTION:Clima astral del día:\n• 06:08 UTC — ☌ Marte Conjunción Urano
+ \n• 06:30 UTC — ☽ Luna entra en Piscis\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b61633ceb5c91f4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:✨ Clima astral 2026-07-05
+DESCRIPTION:Clima astral del día:\n• 00:44 UTC — ✶ Marte Sextil Neptuno\n
+ • 13:06 UTC — △ Marte Trígono Plutón\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:470bfd3b2665ed0c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:✨ Clima astral 2026-07-06
+DESCRIPTION:Clima astral del día:\n• 10:46 UTC — □ Sol Cuadratura Saturno
+ \n• 15:07 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24dadf4f29416604@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:✨ Clima astral 2026-07-07
+DESCRIPTION:Clima astral del día:\n• 10:54 UTC — ♆ Neptuno estaciona retr
+ ógrado\n• 19:29 UTC — 🌗 Cuarto Menguante en Aries\n\nConsejo: elegí 1 o 
+ 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30035b05c70a4552@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:✨ Clima astral 2026-07-08
+DESCRIPTION:Clima astral del día:\n• 20:30 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55d747e342f351f9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:✨ Clima astral 2026-07-09
+DESCRIPTION:Clima astral del día:\n• 17:22 UTC — ♀ Venus entra en Virgo\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0a4c8cad1d3c4d3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:✨ Clima astral 2026-07-10
+DESCRIPTION:Clima astral del día:\n• 07:29 UTC — ☍ Venus Oposición Nodo N
+ orte\n• 07:29 UTC — ☌ Venus Conjunción Nodo Sur\n• 22:41 UTC — ☽ Luna en
+ tra en Géminis\n\nConsejo: elegí 1 o 2 señales principales y no intentes
+  interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:796bd17b8617bdb3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:✨ Clima astral 2026-07-11
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f12f9fb113b0995f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:✨ Clima astral 2026-07-12
+DESCRIPTION:Clima astral del día:\n• 22:46 UTC — ☽ Luna entra en Cáncer\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f57f452ac527f24@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:✨ Clima astral 2026-07-13
+DESCRIPTION:Clima astral del día:\n• 01:26 UTC — ☌ Sol Conjunción Mercuri
+ o\n• 14:27 UTC — □ Venus Cuadratura Urano\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb2c93e6d5bf625@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:✨ Clima astral 2026-07-14
+DESCRIPTION:Clima astral del día:\n• 09:43 UTC — 🌑 Luna Nueva en Cáncer\n
+ • 22:35 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6666b868fdcb6a40@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:✨ Clima astral 2026-07-15
+DESCRIPTION:Clima astral del día:\n• 20:32 UTC — ✶ Urano Sextil Neptuno\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a25a1496989b55@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:✨ Clima astral 2026-07-16
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d70c7d21d36a627b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:✨ Clima astral 2026-07-17
+DESCRIPTION:Clima astral del día:\n• 00:07 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06506996a39e4155@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:✨ Clima astral 2026-07-18
+DESCRIPTION:Clima astral del día:\n• 04:41 UTC — △ Urano Trígono Plutón\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b5206e13cab5851@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:✨ Clima astral 2026-07-19
+DESCRIPTION:Clima astral del día:\n• 04:56 UTC — ☽ Luna entra en Libra\n•
+  18:10 UTC — ✶ Marte Sextil Saturno\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:494c4d2fda4ad412@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:✨ Clima astral 2026-07-20
+DESCRIPTION:Clima astral del día:\n• 07:22 UTC — △ Júpiter Trígono Neptun
+ o\n• 14:43 UTC — ☍ Júpiter Oposición Plutón\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2ca7f2a647c7f98@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:✨ Clima astral 2026-07-21
+DESCRIPTION:Clima astral del día:\n• 11:05 UTC — 🌓 Cuarto Creciente en Li
+ bra\n• 11:09 UTC — ✶ Júpiter Sextil Urano\n• 13:34 UTC — ☽ Luna entra en
+  Escorpio\n\nConsejo: elegí 1 o 2 señales principales y no intentes inte
+ rpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d25c9b4fd840da@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:✨ Clima astral 2026-07-22
+DESCRIPTION:Clima astral del día:\n• 19:13 UTC — ☉ Sol entra en Leo\n\nCo
+ nsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo 
+ junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b20585d40c92d7b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:✨ Clima astral 2026-07-23
+DESCRIPTION:Clima astral del día:\n• 22:57 UTC — ☿ Mercurio estaciona dir
+ ecto\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f95311f9f90ddf9f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:✨ Clima astral 2026-07-24
+DESCRIPTION:Clima astral del día:\n• 01:06 UTC — ☽ Luna entra en Sagitari
+ o\n• 16:28 UTC — ✶ Mercurio Sextil Venus\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3a9637455cf5d9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:✨ Clima astral 2026-07-25
+DESCRIPTION:Clima astral del día:\n• 05:30 UTC — ✶ Neptuno Sextil Plutón\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:defe29f11dd7574e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:✨ Clima astral 2026-07-26
+DESCRIPTION:Clima astral del día:\n• 13:44 UTC — ☽ Luna entra en Capricor
+ nio\n• 19:56 UTC — ♄ Saturno estaciona retrógrado\n\nConsejo: elegí 1 o 
+ 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:687b6c937f83a381@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:✨ Clima astral 2026-07-27
+DESCRIPTION:Clima astral del día:\n• 06:54 UTC — ☍ Sol Oposición Plutón\n
+ • 07:36 UTC — △ Sol Trígono Neptuno\n• 21:36 UTC — ✶ Sol Sextil Urano\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:792fe2f01723f0ee@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:✨ Clima astral 2026-07-28
+DESCRIPTION:Clima astral del día:\n• 00:00 UTC — ☊ Nodo Norte entra en Ac
+ uario\n• 00:00 UTC — ☋ Nodo Sur entra en Leo\n\nConsejo: elegí 1 o 2 señ
+ ales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60e77835a15db680@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:✨ Clima astral 2026-07-29
+DESCRIPTION:Clima astral del día:\n• 01:46 UTC — ☽ Luna entra en Acuario\
+ n• 07:11 UTC — □ Venus Cuadratura Marte\n• 12:17 UTC — ☌ Sol Conjunción 
+ Júpiter\n• 14:35 UTC — 🌕 Luna Llena en Acuario\n\nConsejo: elegí 1 o 2 s
+ eñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6e343f44918456c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:✨ Clima astral 2026-07-30
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f939088b6b83924@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:✨ Clima astral 2026-07-31
+DESCRIPTION:Clima astral del día:\n• 12:13 UTC — ☽ Luna entra en Piscis\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e5eacedef3f7917@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:✨ Clima astral 2026-08-01
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc3f7a9dc006931@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:✨ Clima astral 2026-08-02
+DESCRIPTION:Clima astral del día:\n• 00:29 UTC — □ Venus Cuadratura Lilit
+ h\n• 20:36 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señales p
+ rincipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e69cc308170ac52@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:✨ Clima astral 2026-08-03
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe1148bb9c3a4a4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:✨ Clima astral 2026-08-04
+DESCRIPTION:Clima astral del día:\n• 10:37 UTC — ☍ Marte Oposición Lilith
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:069ed5b777e8ab8a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:✨ Clima astral 2026-08-05
+DESCRIPTION:Clima astral del día:\n• 02:35 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:084de5f36ee0855b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:✨ Clima astral 2026-08-06
+DESCRIPTION:Clima astral del día:\n• 02:21 UTC — 🌗 Cuarto Menguante en Ta
+ uro\n• 19:12 UTC — ♀ Venus entra en Libra\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:846ef744ee571d62@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:✨ Clima astral 2026-08-07
+DESCRIPTION:Clima astral del día:\n• 02:44 UTC — △ Sol Trígono Saturno\n•
+  06:07 UTC — ☽ Luna entra en Géminis\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a97487344ade2e1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:✨ Clima astral 2026-08-08
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8d36dbb27d2cfe@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:✨ Clima astral 2026-08-09
+DESCRIPTION:Clima astral del día:\n• 07:45 UTC — ☽ Luna entra en Cáncer\n
+ • 16:28 UTC — ☿ Mercurio entra en Leo\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209c9bbba3e36669@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:✨ Clima astral 2026-08-10
+DESCRIPTION:Clima astral del día:\n• 18:09 UTC — △ Venus Trígono Plutón\n
+ • 22:01 UTC — ☍ Venus Oposición Neptuno\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e397ae1c670786a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:✨ Clima astral 2026-08-11
+DESCRIPTION:Clima astral del día:\n• 01:44 UTC — △ Marte Trígono Nodo Nor
+ te\n• 01:44 UTC — ✶ Marte Sextil Nodo Sur\n• 08:30 UTC — ♂ Marte entra e
+ n Cáncer\n• 08:38 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:748cd6037030f571@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:✨ Clima astral 2026-08-12
+DESCRIPTION:Clima astral del día:\n• 01:18 UTC — ☍ Mercurio Oposición Plu
+ tón\n• 03:35 UTC — △ Mercurio Trígono Neptuno\n• 03:46 UTC — △ Venus Trí
+ gono Urano\n• 17:36 UTC — 🌑 Luna Nueva en Leo\n• 17:45 UTC — 🌘 Eclipse S
+ olar total\n• 20:45 UTC — ✶ Mercurio Sextil Urano\n\nConsejo: elegí 1 o 
+ 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7937289aba7f30@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:✨ Clima astral 2026-08-13
+DESCRIPTION:Clima astral del día:\n• 10:18 UTC — ☽ Luna entra en Virgo\n•
+  16:12 UTC — ✶ Mercurio Sextil Venus\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:086c380999033ce1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:✨ Clima astral 2026-08-14
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9214a61a539a72b1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:✨ Clima astral 2026-08-15
+DESCRIPTION:Clima astral del día:\n• 11:18 UTC — ☌ Mercurio Conjunción Jú
+ piter\n• 14:19 UTC — ☽ Luna entra en Libra\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:414ff9a1dc4abd94@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:✨ Clima astral 2026-08-16
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89272b1888d5d69b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:✨ Clima astral 2026-08-17
+DESCRIPTION:Clima astral del día:\n• 09:52 UTC — □ Marte Cuadratura Neptu
+ no\n• 15:24 UTC — △ Mercurio Trígono Saturno\n• 16:17 UTC — ✶ Venus Sext
+ il Júpiter\n• 21:46 UTC — ☽ Luna entra en Escorpio\n\nConsejo: elegí 1 o
+  2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b171ce571571b22d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:✨ Clima astral 2026-08-18
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5014db022dfd04@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:✨ Clima astral 2026-08-19
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74f0b863edaafb67@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:✨ Clima astral 2026-08-20
+DESCRIPTION:Clima astral del día:\n• 02:46 UTC — 🌓 Cuarto Creciente en Es
+ corpio\n• 03:03 UTC — △ Sol Trígono Lilith\n• 08:30 UTC — ☽ Luna entra e
+ n Sagitario\n\nConsejo: elegí 1 o 2 señales principales y no intentes in
+ terpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad168f9828f9140@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:✨ Clima astral 2026-08-21
+DESCRIPTION:Clima astral del día:\n• 12:44 UTC — ☍ Venus Oposición Saturn
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5ac97a02cae04b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:✨ Clima astral 2026-08-22
+DESCRIPTION:Clima astral del día:\n• 20:59 UTC — ☽ Luna entra en Capricor
+ nio\n• 22:00 UTC — ☍ Sol Oposición Nodo Norte\n• 22:00 UTC — ☌ Sol Conju
+ nción Nodo Sur\n\nConsejo: elegí 1 o 2 señales principales y no intentes
+  interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:474fac219ec3e326@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:✨ Clima astral 2026-08-23
+DESCRIPTION:Clima astral del día:\n• 02:18 UTC — ☉ Sol entra en Virgo\n\n
+ Consejo: elegí 1 o 2 señales principales y no intentes interpretarlo tod
+ o junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e7fc7523856b540@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:✨ Clima astral 2026-08-24
+DESCRIPTION:Clima astral del día:\n• 06:18 UTC — △ Mercurio Trígono Lilit
+ h\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39e297ab58a09e52@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:✨ Clima astral 2026-08-25
+DESCRIPTION:Clima astral del día:\n• 09:01 UTC — ☽ Luna entra en Acuario\
+ n• 09:05 UTC — ☍ Mercurio Oposición Nodo Norte\n• 09:05 UTC — ☌ Mercurio
+  Conjunción Nodo Sur\n• 11:04 UTC — ☿ Mercurio entra en Virgo\n\nConsejo
+ : elegí 1 o 2 señales principales y no intentes interpretarlo todo junto
+ .
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e758a6fc86cd06e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:✨ Clima astral 2026-08-26
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0493f8f21139cb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:✨ Clima astral 2026-08-27
+DESCRIPTION:Clima astral del día:\n• 17:06 UTC — ☌ Sol Conjunción Mercuri
+ o\n• 19:03 UTC — ☽ Luna entra en Piscis\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:058d22ff711b30a5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:✨ Clima astral 2026-08-28
+DESCRIPTION:Clima astral del día:\n• 04:12 UTC — 🌘 Eclipse Lunar parcial\
+ n• 04:18 UTC — 🌕 Luna Llena en Piscis\n• 07:25 UTC — □ Mercurio Cuadratu
+ ra Urano\n• 22:18 UTC — □ Sol Cuadratura Urano\n\nConsejo: elegí 1 o 2 s
+ eñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c69444f1660db94e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:✨ Clima astral 2026-08-29
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc205f7bda890cae@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:✨ Clima astral 2026-08-30
+DESCRIPTION:Clima astral del día:\n• 02:37 UTC — ☽ Luna entra en Aries\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26f8ffda904ec8ba@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:✨ Clima astral 2026-08-31
+DESCRIPTION:Clima astral del día:\n• 22:16 UTC — △ Júpiter Trígono Saturn
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3158ea4a2f37c4ba@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:✨ Clima astral 2026-09-01
+DESCRIPTION:Clima astral del día:\n• 08:01 UTC — ☽ Luna entra en Tauro\n•
+  09:58 UTC — □ Marte Cuadratura Saturno\n• 13:23 UTC — ✶ Mercurio Sextil
+  Marte\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db28cece51392d33@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:✨ Clima astral 2026-09-02
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07b5c67541f6ae0a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:✨ Clima astral 2026-09-03
+DESCRIPTION:Clima astral del día:\n• 11:47 UTC — ☽ Luna entra en Géminis\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39251ce920c41763@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:✨ Clima astral 2026-09-04
+DESCRIPTION:Clima astral del día:\n• 07:51 UTC — 🌗 Cuarto Menguante en Gé
+ minis\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e55adc32a861d1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:✨ Clima astral 2026-09-05
+DESCRIPTION:Clima astral del día:\n• 14:30 UTC — ☽ Luna entra en Cáncer\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:258f80798c11ca76@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:✨ Clima astral 2026-09-06
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa190ca9bdb128e5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:✨ Clima astral 2026-09-07
+DESCRIPTION:Clima astral del día:\n• 16:49 UTC — ☽ Luna entra en Leo\n\nC
+ onsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo
+  junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca6a4da9d034cd2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:✨ Clima astral 2026-09-08
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e949d3b32a168608@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:✨ Clima astral 2026-09-09
+DESCRIPTION:Clima astral del día:\n• 10:58 UTC — ✶ Venus Sextil Lilith\n•
+  19:35 UTC — ☽ Luna entra en Virgo\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:675088c4ecc88d92@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:✨ Clima astral 2026-09-10
+DESCRIPTION:Clima astral del día:\n• 01:42 UTC — △ Venus Trígono Nodo Nor
+ te\n• 01:42 UTC — ✶ Venus Sextil Nodo Sur\n• 08:06 UTC — ♀ Venus entra e
+ n Escorpio\n• 09:33 UTC — □ Mercurio Cuadratura Lilith\n• 16:20 UTC — ☿ 
+ Mercurio entra en Libra\n• 18:27 UTC — ♅ Urano estaciona retrógrado\n\nC
+ onsejo: elegí 1 o 2 señales principales y no intentes interpretarlo todo
+  junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:334bf1c3cf92f328@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:✨ Clima astral 2026-09-11
+DESCRIPTION:Clima astral del día:\n• 03:27 UTC — 🌑 Luna Nueva en Virgo\n•
+  23:51 UTC — ☽ Luna entra en Libra\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b1464ad223cf79f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:✨ Clima astral 2026-09-12
+DESCRIPTION:Clima astral del día:\n• 13:14 UTC — ✶ Nodo Norte Sextil Lili
+ th\n• 13:14 UTC — △ Nodo Sur Trígono Lilith\n• 16:00 UTC — △ Mercurio Tr
+ ígono Plutón\n• 16:39 UTC — ☍ Mercurio Oposición Neptuno\n\nConsejo: ele
+ gí 1 o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7a902ece9881fd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:✨ Clima astral 2026-09-13
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8cd47b31bce957@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:✨ Clima astral 2026-09-14
+DESCRIPTION:Clima astral del día:\n• 02:40 UTC — △ Mercurio Trígono Urano
+ \n• 06:43 UTC — ☽ Luna entra en Escorpio\n• 17:04 UTC — ⚸ Lilith entra e
+ n Capricornio\n• 19:52 UTC — ✶ Sol Sextil Marte\n\nConsejo: elegí 1 o 2 
+ señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56ab4d602a2b9789@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:✨ Clima astral 2026-09-15
+DESCRIPTION:Clima astral del día:\n• 18:39 UTC — □ Venus Cuadratura Plutó
+ n\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b97561b2dfc9207@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:✨ Clima astral 2026-09-16
+DESCRIPTION:Clima astral del día:\n• 02:07 UTC — ✶ Neptuno Sextil Plutón\
+ n• 16:41 UTC — ☽ Luna entra en Sagitario\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47b98a443a38137b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:✨ Clima astral 2026-09-17
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af8b4d70548a4f8c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:✨ Clima astral 2026-09-18
+DESCRIPTION:Clima astral del día:\n• 10:02 UTC — ☍ Mercurio Oposición Sat
+ urno\n• 20:43 UTC — 🌓 Cuarto Creciente en Sagitario\n\nConsejo: elegí 1 
+ o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c32a62c9a3fd60ab@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:✨ Clima astral 2026-09-19
+DESCRIPTION:Clima astral del día:\n• 04:54 UTC — ☽ Luna entra en Capricor
+ nio\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0d74892c66f991@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:✨ Clima astral 2026-09-20
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb9efa663b393e50@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:✨ Clima astral 2026-09-21
+DESCRIPTION:Clima astral del día:\n• 17:14 UTC — ☽ Luna entra en Acuario\
+ n• 22:51 UTC — ✶ Mercurio Sextil Júpiter\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73705183bf21374b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:✨ Clima astral 2026-09-22
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44bd791d3e6da611@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:✨ Clima astral 2026-09-23
+DESCRIPTION:Clima astral del día:\n• 00:05 UTC — ☉ Sol entra en Libra\n\n
+ Consejo: elegí 1 o 2 señales principales y no intentes interpretarlo tod
+ o junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:735aaf5bcaa705c3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:✨ Clima astral 2026-09-24
+DESCRIPTION:Clima astral del día:\n• 01:43 UTC — □ Sol Cuadratura Lilith\
+ n• 03:23 UTC — ☽ Luna entra en Piscis\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fdc273bc7a08235@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:✨ Clima astral 2026-09-25
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efbdce8bb152276c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:✨ Clima astral 2026-09-26
+DESCRIPTION:Clima astral del día:\n• 01:36 UTC — ☍ Sol Oposición Neptuno\
+ n• 05:34 UTC — △ Sol Trígono Plutón\n• 10:23 UTC — ☽ Luna entra en Aries
+ \n• 16:49 UTC — 🌕 Luna Llena en Aries\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13a5b7f12d733d8a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:✨ Clima astral 2026-09-27
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dad0e63684d0b24a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:✨ Clima astral 2026-09-28
+DESCRIPTION:Clima astral del día:\n• 02:48 UTC — ♂ Marte entra en Leo\n• 
+ 14:40 UTC — ☽ Luna entra en Tauro\n• 16:21 UTC — △ Sol Trígono Urano\n\n
+ Consejo: elegí 1 o 2 señales principales y no intentes interpretarlo tod
+ o junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5035fea83d2a297@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:✨ Clima astral 2026-09-29
+DESCRIPTION:Clima astral del día:\n• 22:05 UTC — △ Mercurio Trígono Nodo 
+ Norte\n• 22:05 UTC — ✶ Mercurio Sextil Nodo Sur\n\nConsejo: elegí 1 o 2 
+ señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:860f3a687cf48af3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:✨ Clima astral 2026-09-30
+DESCRIPTION:Clima astral del día:\n• 11:44 UTC — ☿ Mercurio entra en Esco
+ rpio\n• 17:26 UTC — ☽ Luna entra en Géminis\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4065adb2dd57fea@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:✨ Clima astral 2026-10-01
+DESCRIPTION:Clima astral del día:\n• 22:44 UTC — ✶ Mercurio Sextil Lilith
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4366b37137b982b3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:✨ Clima astral 2026-10-02
+DESCRIPTION:Clima astral del día:\n• 09:19 UTC — □ Mercurio Cuadratura Ma
+ rte\n• 19:54 UTC — ☽ Luna entra en Cáncer\n• 20:44 UTC — □ Mercurio Cuad
+ ratura Plutón\n• 22:17 UTC — △ Marte Trígono Neptuno\n\nConsejo: elegí 1
+  o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2671bf11fc3477c1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:✨ Clima astral 2026-10-03
+DESCRIPTION:Clima astral del día:\n• 07:15 UTC — ♀ Venus estaciona retróg
+ rado\n• 10:39 UTC — ☍ Marte Oposición Plutón\n• 13:25 UTC — 🌗 Cuarto Men
+ guante en Cáncer\n\nConsejo: elegí 1 o 2 señales principales y no intent
+ es interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0fab4fa99936b06@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:✨ Clima astral 2026-10-04
+DESCRIPTION:Clima astral del día:\n• 12:29 UTC — ☍ Sol Oposición Saturno\
+ n• 22:54 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6be6b241ae1173a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:✨ Clima astral 2026-10-05
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60edbcd18806998a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:✨ Clima astral 2026-10-06
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:013deecaa65d9051@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:✨ Clima astral 2026-10-07
+DESCRIPTION:Clima astral del día:\n• 00:10 UTC — ☌ Mercurio Conjunción Ve
+ nus\n• 02:52 UTC — ☽ Luna entra en Virgo\n• 10:42 UTC — ✶ Marte Sextil U
+ rano\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd03ccb06d1d19f3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:✨ Clima astral 2026-10-08
+DESCRIPTION:Clima astral del día:\n• 12:08 UTC — □ Neptuno Cuadratura Lil
+ ith\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:114f8656282c3a3b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:✨ Clima astral 2026-10-09
+DESCRIPTION:Clima astral del día:\n• 08:10 UTC — ☽ Luna entra en Libra\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:975e2b40f78c9943@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:✨ Clima astral 2026-10-10
+DESCRIPTION:Clima astral del día:\n• 15:50 UTC — 🌑 Luna Nueva en Libra\n•
+  21:28 UTC — □ Venus Cuadratura Marte\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7336059793458907@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:✨ Clima astral 2026-10-11
+DESCRIPTION:Clima astral del día:\n• 15:21 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d859d58c63b2f758@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:✨ Clima astral 2026-10-12
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23b32778136e5207@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:✨ Clima astral 2026-10-13
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32c9d41d19655654@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:✨ Clima astral 2026-10-14
+DESCRIPTION:Clima astral del día:\n• 00:59 UTC — ☽ Luna entra en Sagitari
+ o\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fca6ebe625d6ee1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:✨ Clima astral 2026-10-15
+DESCRIPTION:Clima astral del día:\n• 08:21 UTC — ✶ Sol Sextil Júpiter\n\n
+ Consejo: elegí 1 o 2 señales principales y no intentes interpretarlo tod
+ o junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5648324ab990f2c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:✨ Clima astral 2026-10-16
+DESCRIPTION:Clima astral del día:\n• 02:40 UTC — ♇ Plutón estaciona direc
+ to\n• 08:33 UTC — △ Marte Trígono Saturno\n• 12:57 UTC — ☽ Luna entra en
+  Capricornio\n\nConsejo: elegí 1 o 2 señales principales y no intentes i
+ nterpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:155dc2bb42e693c2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:✨ Clima astral 2026-10-17
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b109d8de11a2d0cd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:✨ Clima astral 2026-10-18
+DESCRIPTION:Clima astral del día:\n• 16:12 UTC — 🌓 Cuarto Creciente en Ca
+ pricornio\n• 23:04 UTC — ✶ Venus Sextil Lilith\n\nConsejo: elegí 1 o 2 s
+ eñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e074fcd4ee764a49@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:✨ Clima astral 2026-10-19
+DESCRIPTION:Clima astral del día:\n• 01:39 UTC — ☽ Luna entra en Acuario\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ede3b37d60a54ec0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:✨ Clima astral 2026-10-20
+DESCRIPTION:Clima astral del día:\n• 06:52 UTC — □ Venus Cuadratura Plutó
+ n\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09b6773e51884690@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:✨ Clima astral 2026-10-21
+DESCRIPTION:Clima astral del día:\n• 10:41 UTC — △ Sol Trígono Nodo Norte
+ \n• 10:41 UTC — ✶ Sol Sextil Nodo Sur\n• 12:35 UTC — ☽ Luna entra en Pis
+ cis\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad9266079b00e7c7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:✨ Clima astral 2026-10-22
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24fbe48bc5fa940d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:✨ Clima astral 2026-10-23
+DESCRIPTION:Clima astral del día:\n• 09:37 UTC — ☉ Sol entra en Escorpio\
+ n• 19:53 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de3561d8e3b02e5d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:✨ Clima astral 2026-10-24
+DESCRIPTION:Clima astral del día:\n• 03:44 UTC — ☌ Sol Conjunción Venus\n
+ • 07:12 UTC — ☿ Mercurio estaciona retrógrado\n\nConsejo: elegí 1 o 2 se
+ ñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dd7e0f1cdfaebd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:✨ Clima astral 2026-10-25
+DESCRIPTION:Clima astral del día:\n• 23:34 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf63b14fb569def@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:✨ Clima astral 2026-10-26
+DESCRIPTION:Clima astral del día:\n• 00:00 UTC — ♀ Venus entra en Libra\n
+ • 04:11 UTC — 🌕 Luna Llena en Tauro\n• 12:11 UTC — □ Sol Cuadratura Plut
+ ón\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1389d628e43d127d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:✨ Clima astral 2026-10-27
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95f0e362ce8ea570@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:✨ Clima astral 2026-10-28
+DESCRIPTION:Clima astral del día:\n• 01:01 UTC — ☽ Luna entra en Géminis\
+ n• 06:46 UTC — ✶ Sol Sextil Lilith\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43de0f014818d818@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:✨ Clima astral 2026-10-29
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e29fe2df3d9a78b3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:✨ Clima astral 2026-10-30
+DESCRIPTION:Clima astral del día:\n• 02:05 UTC — ☽ Luna entra en Cáncer\n
+ • 12:31 UTC — △ Venus Trígono Nodo Norte\n• 12:31 UTC — ✶ Venus Sextil N
+ odo Sur\n• 17:06 UTC — □ Mercurio Cuadratura Marte\n\nConsejo: elegí 1 o
+  2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dcf987458c55f11@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:✨ Clima astral 2026-10-31
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b81e0934ad77172@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:✨ Clima astral 2026-11-01
+DESCRIPTION:Clima astral del día:\n• 04:18 UTC — ☽ Luna entra en Leo\n• 2
+ 0:28 UTC — 🌗 Cuarto Menguante en Leo\n\nConsejo: elegí 1 o 2 señales pri
+ ncipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d5a805ea3f939f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:✨ Clima astral 2026-11-02
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:531a8aebbfe9aa22@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:✨ Clima astral 2026-11-03
+DESCRIPTION:Clima astral del día:\n• 08:27 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a1531a091a6ba7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:✨ Clima astral 2026-11-04
+DESCRIPTION:Clima astral del día:\n• 10:45 UTC — ✶ Venus Sextil Júpiter\n
+ • 14:24 UTC — ☌ Sol Conjunción Mercurio\n\nConsejo: elegí 1 o 2 señales 
+ principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58aefbca48079b57@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:✨ Clima astral 2026-11-05
+DESCRIPTION:Clima astral del día:\n• 14:38 UTC — ☽ Luna entra en Libra\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23c1ded0f47a8b75@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:✨ Clima astral 2026-11-06
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0201ccaf864ebf51@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:✨ Clima astral 2026-11-07
+DESCRIPTION:Clima astral del día:\n• 22:39 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5195bea09b14225c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:✨ Clima astral 2026-11-08
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3d58575b7c904d9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:✨ Clima astral 2026-11-09
+DESCRIPTION:Clima astral del día:\n• 07:02 UTC — 🌑 Luna Nueva en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:616fdf03a0278ccc@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:✨ Clima astral 2026-11-10
+DESCRIPTION:Clima astral del día:\n• 01:22 UTC — ✶ Mercurio Sextil Lilith
+ \n• 06:58 UTC — ✶ Venus Sextil Marte\n• 08:35 UTC — ☽ Luna entra en Sagi
+ tario\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9930474736807949@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:✨ Clima astral 2026-11-11
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ddc281a8f3b367@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:✨ Clima astral 2026-11-12
+DESCRIPTION:Clima astral del día:\n• 05:48 UTC — ☍ Júpiter Oposición Nodo
+  Norte\n• 05:48 UTC — ☌ Júpiter Conjunción Nodo Sur\n• 20:27 UTC — ☽ Lun
+ a entra en Capricornio\n\nConsejo: elegí 1 o 2 señales principales y no 
+ intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bcb6f39a14ee43a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:✨ Clima astral 2026-11-13
+DESCRIPTION:Clima astral del día:\n• 15:53 UTC — ☿ Mercurio estaciona dir
+ ecto\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpret
+ arlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5934a1f9fedc50a7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:✨ Clima astral 2026-11-14
+DESCRIPTION:Clima astral del día:\n• 00:27 UTC — ♀ Venus estaciona direct
+ o\n• 18:03 UTC — ☍ Marte Oposición Nodo Norte\n• 18:03 UTC — ☌ Marte Con
+ junción Nodo Sur\n\nConsejo: elegí 1 o 2 señales principales y no intent
+ es interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d08b3afaef7cbc47@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:✨ Clima astral 2026-11-15
+DESCRIPTION:Clima astral del día:\n• 09:24 UTC — ☽ Luna entra en Acuario\
+ n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo 
+ todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d21c984cbdcf9e3b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:✨ Clima astral 2026-11-16
+DESCRIPTION:Clima astral del día:\n• 06:24 UTC — ☌ Marte Conjunción Júpit
+ er\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e224d32d6dea3dbb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:✨ Clima astral 2026-11-17
+DESCRIPTION:Clima astral del día:\n• 11:47 UTC — 🌓 Cuarto Creciente en Ac
+ uario\n• 11:50 UTC — □ Sol Cuadratura Nodo Norte\n• 11:50 UTC — □ Sol Cu
+ adratura Nodo Sur\n• 21:19 UTC — ☽ Luna entra en Piscis\n\nConsejo: eleg
+ í 1 o 2 señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:191264044f344b7a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:✨ Clima astral 2026-11-18
+DESCRIPTION:Clima astral del día:\n• 09:38 UTC — □ Sol Cuadratura Júpiter
+ \n• 20:47 UTC — ✶ Mercurio Sextil Lilith\n\nConsejo: elegí 1 o 2 señales
+  principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0ba9d440689b60@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:✨ Clima astral 2026-11-19
+DESCRIPTION:Clima astral del día:\n• 17:47 UTC — □ Sol Cuadratura Marte\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa496c1d94fb190d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:✨ Clima astral 2026-11-20
+DESCRIPTION:Clima astral del día:\n• 05:52 UTC — ☽ Luna entra en Aries\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf0534b852faef09@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:✨ Clima astral 2026-11-21
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30b1d3f1ef353564@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:✨ Clima astral 2026-11-22
+DESCRIPTION:Clima astral del día:\n• 07:23 UTC — ☉ Sol entra en Sagitario
+ \n• 10:09 UTC — ☽ Luna entra en Tauro\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8849a595c3ff2457@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:✨ Clima astral 2026-11-23
+DESCRIPTION:Clima astral del día:\n• 14:17 UTC — △ Venus Trígono Nodo Nor
+ te\n• 14:17 UTC — ✶ Venus Sextil Nodo Sur\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d4899abeeb69b86@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:✨ Clima astral 2026-11-24
+DESCRIPTION:Clima astral del día:\n• 00:07 UTC — △ Sol Trígono Neptuno\n•
+  11:09 UTC — ☽ Luna entra en Géminis\n• 14:53 UTC — 🌕 Luna Llena en Gémi
+ nis\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1f4f848a0f79163@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:✨ Clima astral 2026-11-25
+DESCRIPTION:Clima astral del día:\n• 17:27 UTC — ✶ Sol Sextil Plutón\n• 2
+ 2:41 UTC — ☍ Sol Oposición Urano\n• 23:37 UTC — ♂ Marte entra en Virgo\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d03778c564ee121e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:✨ Clima astral 2026-11-26
+DESCRIPTION:Clima astral del día:\n• 10:51 UTC — ☽ Luna entra en Cáncer\n
+ • 11:55 UTC — □ Saturno Cuadratura Lilith\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c9cdbd3b99bd9d4c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:✨ Clima astral 2026-11-27
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:136b225e300090d0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:✨ Clima astral 2026-11-28
+DESCRIPTION:Clima astral del día:\n• 11:20 UTC — ☽ Luna entra en Leo\n• 1
+ 1:52 UTC — ✶ Venus Sextil Júpiter\n\nConsejo: elegí 1 o 2 señales princi
+ pales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:163e76ab4f3c4952@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:✨ Clima astral 2026-11-29
+DESCRIPTION:Clima astral del día:\n• 11:24 UTC — △ Urano Trígono Plutón\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb276b1ff94a602@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:✨ Clima astral 2026-11-30
+DESCRIPTION:Clima astral del día:\n• 06:05 UTC — △ Sol Trígono Saturno\n•
+  14:12 UTC — ☽ Luna entra en Virgo\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bf92558761b79e4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:✨ Clima astral 2026-12-01
+DESCRIPTION:Clima astral del día:\n• 06:08 UTC — 🌗 Cuarto Menguante en Vi
+ rgo\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpreta
+ rlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0db32fb72c58b447@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✨ Clima astral 2026-12-02
+DESCRIPTION:Clima astral del día:\n• 05:30 UTC — □ Mercurio Cuadratura No
+ do Norte\n• 05:30 UTC — □ Mercurio Cuadratura Nodo Sur\n• 20:03 UTC — ☽ 
+ Luna entra en Libra\n\nConsejo: elegí 1 o 2 señales principales y no int
+ entes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:231bf609572b3a74@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:✨ Clima astral 2026-12-03
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52c3010b86f1fd82@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:✨ Clima astral 2026-12-04
+DESCRIPTION:Clima astral del día:\n• 07:01 UTC — □ Mercurio Cuadratura Jú
+ piter\n• 08:12 UTC — ♀ Venus entra en Escorpio\n• 19:30 UTC — □ Marte Cu
+ adratura Urano\n\nConsejo: elegí 1 o 2 señales principales y no intentes
+  interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e385cc3197475e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:✨ Clima astral 2026-12-05
+DESCRIPTION:Clima astral del día:\n• 04:35 UTC — ☽ Luna entra en Escorpio
+ \n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo
+  todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3333fbca6042b82d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:✨ Clima astral 2026-12-06
+DESCRIPTION:Clima astral del día:\n• 08:33 UTC — ☿ Mercurio entra en Sagi
+ tario\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ef0765bd0a7a5a3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:✨ Clima astral 2026-12-07
+DESCRIPTION:Clima astral del día:\n• 10:14 UTC — △ Mercurio Trígono Neptu
+ no\n• 15:06 UTC — ☽ Luna entra en Sagitario\n\nConsejo: elegí 1 o 2 seña
+ les principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46123e2e43836dee@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:✨ Clima astral 2026-12-08
+DESCRIPTION:Clima astral del día:\n• 10:28 UTC — ☍ Mercurio Oposición Ura
+ no\n• 19:31 UTC — ✶ Mercurio Sextil Plutón\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a16ed41c4f38daea@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:✨ Clima astral 2026-12-09
+DESCRIPTION:Clima astral del día:\n• 00:51 UTC — 🌑 Luna Nueva en Sagitari
+ o\n• 13:38 UTC — □ Mercurio Cuadratura Marte\n• 18:34 UTC — □ Venus Cuad
+ ratura Plutón\n\nConsejo: elegí 1 o 2 señales principales y no intentes 
+ interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c943c850939a1423@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:✨ Clima astral 2026-12-10
+DESCRIPTION:Clima astral del día:\n• 03:08 UTC — ☽ Luna entra en Capricor
+ nio\n• 23:31 UTC — ♄ Saturno estaciona directo\n\nConsejo: elegí 1 o 2 s
+ eñales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea0fb1276389dcd2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:✨ Clima astral 2026-12-11
+DESCRIPTION:Clima astral del día:\n• 13:25 UTC — △ Mercurio Trígono Satur
+ no\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretar
+ lo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f6147e0cfeddc8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:✨ Clima astral 2026-12-12
+DESCRIPTION:Clima astral del día:\n• 09:06 UTC — ✶ Venus Sextil Marte\n• 
+ 16:05 UTC — ☽ Luna entra en Acuario\n• 22:17 UTC — ♆ Neptuno estaciona d
+ irecto\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e336ebbd5133c164@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:✨ Clima astral 2026-12-13
+DESCRIPTION:Clima astral del día:\n• 00:56 UTC — ♃ Júpiter estaciona retr
+ ógrado\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpr
+ etarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b03c6c8310f3a14b@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:✨ Clima astral 2026-12-14
+DESCRIPTION:Clima astral del día:\n• 05:11 UTC — ✶ Sol Sextil Nodo Norte\
+ n• 05:11 UTC — △ Sol Trígono Nodo Sur\n\nConsejo: elegí 1 o 2 señales pr
+ incipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aac4724413f6d630@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:✨ Clima astral 2026-12-15
+DESCRIPTION:Clima astral del día:\n• 04:35 UTC — ☽ Luna entra en Piscis\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de6c25230fd5b519@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:✨ Clima astral 2026-12-16
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0528de79d58eae@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:✨ Clima astral 2026-12-17
+DESCRIPTION:Clima astral del día:\n• 05:42 UTC — 🌓 Cuarto Creciente en Pi
+ scis\n• 14:34 UTC — ☽ Luna entra en Aries\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5da81c4d698c68bd@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:✨ Clima astral 2026-12-18
+DESCRIPTION:Clima astral del día:\n• 04:33 UTC — ✶ Venus Sextil Lilith\n•
+  21:21 UTC — △ Sol Trígono Júpiter\n\nConsejo: elegí 1 o 2 señales princ
+ ipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:573bfdcbe89c0076@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:✨ Clima astral 2026-12-19
+DESCRIPTION:Clima astral del día:\n• 20:29 UTC — ☽ Luna entra en Tauro\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0d0e234e7ba933e@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:✨ Clima astral 2026-12-20
+DESCRIPTION:Clima astral del día:\n• 16:27 UTC — ✶ Mercurio Sextil Nodo N
+ orte\n• 16:27 UTC — △ Mercurio Trígono Nodo Sur\n\nConsejo: elegí 1 o 2 
+ señales principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b510101dffa20ffb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✨ Clima astral 2026-12-21
+DESCRIPTION:Clima astral del día:\n• 20:50 UTC — ☉ Sol entra en Capricorn
+ io\n• 22:27 UTC — ☽ Luna entra en Géminis\n\nConsejo: elegí 1 o 2 señale
+ s principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4efaf44498f4e866@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:✨ Clima astral 2026-12-22
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dabcd06d153ad1f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:✨ Clima astral 2026-12-23
+DESCRIPTION:Clima astral del día:\n• 11:37 UTC — □ Sol Cuadratura Neptuno
+ \n• 18:02 UTC — △ Mercurio Trígono Júpiter\n• 21:58 UTC — ☽ Luna entra e
+ n Cáncer\n\nConsejo: elegí 1 o 2 señales principales y no intentes inter
+ pretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:892746c17d42d846@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:✨ Clima astral 2026-12-24
+DESCRIPTION:Clima astral del día:\n• 01:28 UTC — 🌕 Luna Llena en Cáncer\n
+ \nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo t
+ odo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad46a10a4d3fe097@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:✨ Clima astral 2026-12-25
+DESCRIPTION:Clima astral del día:\n• 18:22 UTC — ☿ Mercurio entra en Capr
+ icornio\n• 21:12 UTC — ☽ Luna entra en Leo\n\nConsejo: elegí 1 o 2 señal
+ es principales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb75f8dc8cbaa956@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:✨ Clima astral 2026-12-26
+DESCRIPTION:Clima astral del día:\n• 19:46 UTC — □ Mercurio Cuadratura Ne
+ ptuno\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpre
+ tarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8247393b07cc3da8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:✨ Clima astral 2026-12-27
+DESCRIPTION:Clima astral del día:\n• 22:12 UTC — ☽ Luna entra en Virgo\n\
+ nConsejo: elegí 1 o 2 señales principales y no intentes interpretarlo to
+ do junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c724d91a74a36a7@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:✨ Clima astral 2026-12-28
+DESCRIPTION:Clima astral del día:\n• Sin hitos exactos mayores calculados
+ .\n\nConsejo: elegí 1 o 2 señales principales y no intentes interpretarl
+ o todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db3c70c8c6152513@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:✨ Clima astral 2026-12-29
+DESCRIPTION:Clima astral del día:\n• 22:48 UTC — □ Venus Cuadratura Nodo 
+ Norte\n• 22:48 UTC — □ Venus Cuadratura Nodo Sur\n• 23:27 UTC — □ Sol Cu
+ adratura Saturno\n\nConsejo: elegí 1 o 2 señales principales y no intent
+ es interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3670ca058e03d6b2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:✨ Clima astral 2026-12-30
+DESCRIPTION:Clima astral del día:\n• 02:26 UTC — ☽ Luna entra en Libra\n•
+  18:59 UTC — 🌗 Cuarto Menguante en Libra\n• 23:54 UTC — □ Mercurio Cuadr
+ atura Saturno\n\nConsejo: elegí 1 o 2 señales principales y no intentes 
+ interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:523e909f5d54ca9f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:✨ Clima astral 2026-12-31
+DESCRIPTION:Clima astral del día:\n• 12:00 UTC — △ Sol Trígono Marte\n• 2
+ 3:29 UTC — △ Mercurio Trígono Marte\n\nConsejo: elegí 1 o 2 señales prin
+ cipales y no intentes interpretarlo todo junto.
+CATEGORIES:Resumen diario
+COLOR:lavender
+X-APPLE-CALENDAR-COLOR:lavender
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
